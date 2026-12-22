@@ -1,0 +1,7 @@
+name = "ai-smart-assistant-api"
+main = "index.js"
+compatibility_date = "2026-12-22"
+
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
+ALLOWED_ORIGIN = "*"
